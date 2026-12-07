@@ -3,7 +3,7 @@ on: pull_request_target
 
 jobs:
   signed-commits:
-    uses: llm-d/llm-d-infra/.github/workflows/reusable-signed-commits.yaml@991b7368b05664fdaa9788521e7482655323e0a4 # main
+    uses: llm-d/llm-d-infra/.github/workflows/reusable-signed-commits.yaml@90b0827a24924b1b4c6640785d3221ecaf59be9a # main
     permissions:
       contents: read
       pull-requests: write
