@@ -10,7 +10,7 @@ require (
 	github.com/prometheus-operator/prometheus-operator/pkg/apis/monitoring v0.89.0
 	github.com/spf13/viper v1.21.0
 	github.com/stretchr/testify v1.12.1
-	gonum.org/v1/gonum v0.17.0
+	gonum.org/v1/gonum v0.18.0
 	k8s.io/apimachinery v0.34.5
 	k8s.io/client-go v0.34.5
 	sigs.k8s.io/controller-runtime v0.22.5
